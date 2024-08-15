@@ -54,7 +54,7 @@
 
 [OPTIONAL - AA Elisif Start Dialogue Only in Blue Palace](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/#)
 
-[Patch v.1.81 SE_AE_any version](https://www.loverslab.com/files/file/26322-demonic-creatures-mod-version-v18-patch-v181/)
+[Patch v.1.82 SE_AE_any version](https://www.loverslab.com/files/file/26322-demonic-creatures-mod-version-v18-patch-v181/)
 
 [Patched SE SL TOOLS Updated](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
 
@@ -115,6 +115,8 @@
 [SOS PapyrusUtil version Beta 4 (UPDATE)](https://www.loverslab.com/topic/95031-schlongs-of-skyrim-se/page/123/#comment-3586959)
 
 [TRX - Futanari Addon124](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
+
+[V1.8 SE Patches&Docs](https://www.loverslab.com/files/file/26322-demonic-creatures-mod-version-v18-patch-v181/#)
 
 [WetFunction_1.0_CBBE_texture 4K](https://www.loverslab.com/files/file/2732-sweaty-wet-skin-auto-adjustment/)
 
