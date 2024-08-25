@@ -70,6 +70,8 @@
 
 [SexLab Aroused Creatures SE v04.14](https://www.loverslab.com/files/file/6022-sexlab-aroused-creatures-se-2022-12-22/)
 
+[Sexlab Aroused NG v0.2.2](https://www.loverslab.com/files/file/27713-alpha-sexlab-aroused-ng/)
+
 [SexLab Creature Animation Remover](https://www.loverslab.com/files/file/18855-sl-default-animation-remover/#)
 
 [Sexlab Cum Overlays Extended v0.1.0](https://www.loverslab.com/files/file/25743-sexlab-cum-overlays-extended/)
@@ -90,9 +92,9 @@
 
 [SexLab-Separate-Orgasm 2023-01-16](https://www.loverslab.com/files/file/5929-sexlab-separate-orgasm-se/)
 
-[SexLabArousedSSELoose-29](https://www.loverslab.com/files/file/5482-sexlab-aroused-redux-sse-version-29/)
-
 [SexLabMatchMaker.Rev7](https://www.loverslab.com/files/file/163-sexlab-matchmaker-updated-09172014/)
+
+[SL smooth expressions 3.0.2](https://www.loverslab.com/files/file/31585-sexlab-smooth-expressions/)
 
 [SLAL_AnimationsByLeito_v1.6SE](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
@@ -104,11 +106,15 @@
 
 [SlaveTats CumTextures Remake v1.2.5](https://www.loverslab.com/files/file/2968-sexlab-cum-textures-remake-slavetats/)
 
+[SLGP - SexLab Grass Patch SLSO 1.0.0](https://www.loverslab.com/files/file/25455-slgp-sexlab-grass-patch/)
+
 [SLWidgets 2.0.15 (SE)](https://www.loverslab.com/files/file/19148-sl-widgets/)
 
 [SOS - Futanari CBBE SSE V1.1b](https://www.loverslab.com/files/file/11344-sos-addon-futanari-cbbe-sse/)
 
 [SOS - No Futanari Schlong - Addon](https://www.loverslab.com/files/file/13011-sos-no-futanari-schlong-addon/)
+
+[SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20240412)](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
 
 [SOS NPC Female Pubics v 2.0.4](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/)
 
