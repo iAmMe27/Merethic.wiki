@@ -46,7 +46,7 @@
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
-[NCK30 SLAL 3.9 SE](https://www.loverslab.com/files/file/6878-nck30-animations/)
+[NCK30 SLAL 4.3 SE](https://www.loverslab.com/files/file/6878-nck30-animations/)
 
 [Nethers_Follower_Framework_UNI_2_7_9](https://www.loverslab.com/files/file/6188-nethers-follower-framework/)
 
