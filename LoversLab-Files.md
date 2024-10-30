@@ -68,8 +68,6 @@
 
 [ScrappiesMatchmaker - 1.5.1.1](https://www.loverslab.com/files/file/19891-scrappies-matchmaker/)
 
-[SexLab Aroused Creatures SE v04.14](https://www.loverslab.com/files/file/6022-sexlab-aroused-creatures-se-2022-12-22/)
-
 [Sexlab Aroused NG v0.2.2](https://www.loverslab.com/files/file/27713-alpha-sexlab-aroused-ng/)
 
 [SexLab Creature Animation Remover](https://www.loverslab.com/files/file/18855-sl-default-animation-remover/#)
@@ -98,7 +96,7 @@
 
 [SLAL_AnimationsByLeito_v1.6SE](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
-[SLAL_Billyy_Animations v7.9 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2022-11-2/)
+[SLAL_Billyy_Animations v8.2 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2024-9-1/)
 
 [SLAL_M2MAnimations_SE_v20210222](https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)
 
@@ -127,3 +125,4 @@
 [WetFunction_1.0_CBBE_texture 4K](https://www.loverslab.com/files/file/2732-sweaty-wet-skin-auto-adjustment/)
 
 [YameteKudasai - 2.1.3](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+
