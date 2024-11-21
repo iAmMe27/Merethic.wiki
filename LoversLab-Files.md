@@ -120,8 +120,6 @@
 
 [TRX - Futanari Addon124](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
-[V1.8 SE Patches&Docs](https://www.loverslab.com/files/file/26322-demonic-creatures-mod-version-v18-patch-v181/#)
-
 [WetFunction_1.0_CBBE_texture 4K](https://www.loverslab.com/files/file/2732-sweaty-wet-skin-auto-adjustment/)
 
 [YameteKudasai - 2.1.3](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
