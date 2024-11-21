@@ -56,8 +56,6 @@
 
 [OPTIONAL - AA Elisif Start Dialogue Only in Blue Palace](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/#)
 
-[Patch v.1.82 SE_AE_any version](https://www.loverslab.com/files/file/26322-demonic-creatures-mod-version-v18-patch-v181/)
-
 [Patched SE SL TOOLS Updated](https://www.loverslab.com/files/file/10660-sexlab-tools-for-se-patched/)
 
 [Practical Defeat v0.4.7](https://www.loverslab.com/files/file/37671-ponzi-dump/#)
