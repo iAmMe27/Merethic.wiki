@@ -19,3 +19,5 @@
 [[NINI] Destroyer [SE] - CBBE](https://www.mediafire.com/file/3pu5h6llihbl1vh/%255BNINI%255D_Destroyer_%255BSE%255D_-_CBBE.7z/file)
 
 [[NINI] Venus Valkyrie [SE] - CBBE](https://www.mediafire.com/file/43xcd5uhvfujrl4/%25255BNINI%25255D_Venus_Valkyrie_%25255BSE%25255D_-_CBBE.7z)
+
+[Demonic Creatures v1.9](https://www.mediafire.com/file/dagsc06w2e3fhao/Demonic+Creatures+V1.9+SE_AE_any+version.7z/file)
