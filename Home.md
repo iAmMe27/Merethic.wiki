@@ -10,3 +10,4 @@ Welcome to the Merethic wiki!
 
 ## [Mega Files](https://github.com/iAmMe27/Merethic/wiki/Mega-Files)
 
+## [Yandex Files](https://github.com/iAmMe27/Merethic/wiki/Yandex)
