@@ -40,9 +40,9 @@
 
 [Flawns Vanilla Argonians Textures for TRX Futanari Horse Addon](https://www.loverslab.com/files/file/23144-flawns-vanilla-argonians-textures-for-trx-futanari-horse-addon/)
 
-[FlufyFox_SLAL_SE_C 3.2.1](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-18122023#)
+[FlufyFox_SLAL_SE_C 3.4](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-18122023#)
 
-[FlufyFox_SLAL_SE_Human 3.1.2](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-18122023)
+[FlufyFox_SLAL_SE_Human 3.3](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-18122023)
 
 [Follower needs v10.5](https://www.loverslab.com/files/file/16991-sexlab-follower-needs/)
 
