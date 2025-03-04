@@ -1,1 +1,1 @@
-[Eyes Mod 3](https://disk.yandex.ru/d/ogrEiFwGFnNcLQ)
+[EyesMod3_FullUncompressed2K](https://disk.yandex.ru/d/ogrEiFwGFnNcLQ)
