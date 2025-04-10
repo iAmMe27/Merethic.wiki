@@ -86,7 +86,7 @@
 
 [SLAL_AnimationsByLeito_v1.6SE](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
-[SLAL_Billyy_Animations v8.2 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2024-9-1/)
+[SLAL_Billyy_Animations v8.9 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2024-9-1/)
 
 [SLAL_M2MAnimations_SE_v20210222](https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)
 
