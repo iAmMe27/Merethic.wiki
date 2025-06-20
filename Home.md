@@ -12,4 +12,4 @@ Welcome to the Merethic wiki!
 
 ### [Yandex Files](https://github.com/iAmMe27/Merethic/wiki/Yandex)
 
-### [Other Commonly Failing Downloads](https://github.com/iAmMe27/Merethic/wiki/Other-Commonly-Failing-Downloads)
+### [Known Commonly Failing Downloads](https://github.com/iAmMe27/Merethic/wiki/Other-Commonly-Failing-Downloads)
