@@ -48,29 +48,31 @@
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
+[MoreNastyCrittersSE&AE_v16](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/)
+
+[NCK30 SLAL 4.4 SE](https://www.loverslab.com/topic/249369-nck30-animations-37-se/#findComment-7042170)
+
 [Nethers_Follower_Framework_UNI_2_7_9](https://www.loverslab.com/files/file/6188-nethers-follower-framework/)
 
 [NoOverpenetration_SE_1.0](https://www.loverslab.com/files/file/10339-no-overpenetration-se/)
 
 [OPTIONAL - AA Elisif Start Dialogue Only in Blue Palace](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/#)
 
-[Practical Defeat v0.4.7](https://www.loverslab.com/files/file/37671-ponzi-dump/#)
+[Practical Defeat ReAnimated 0.4.8](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/)
+
+[Practical Defeat Reanimated Voicepack](https://www.loverslab.com/files/file/27944-practical-defeat-reanimated-047-voicepack/)
 
 [Radiant Prostitution-Gigolo SE v7.0.4](https://www.loverslab.com/files/file/17325-radiant-prostitution-gigolo-se/)
 
 [Schlongs_of_Skyrim_SE - v1.1.4](https://www.loverslab.com/files/file/5355-schlongs-of-skyrim-se/)
 
-[ScrappiesMatchmaker - 1.5.1.1](https://www.loverslab.com/files/file/19891-scrappies-matchmaker/)
+[ScrappiesMatchmaker - 1.5.2](https://www.loverslab.com/files/file/19891-scrappies-matchmaker/)
 
 [Sexlab Aroused NG v0.2.2](https://www.loverslab.com/files/file/37671-ponzi-dump/##)
 
 [SexLab CumTextures Remake v1.2](https://www.loverslab.com/files/file/2968-sexlab-cum-textures-remake-slavetats/)
 
 [SexLab EagerNPCSERev2](https://www.loverslab.com/files/file/7309-sexlab-eager-npcs-se-slen/)
-
-[SexLab Framework PPLUS - V2.12.0 - 1.6.1170](https://www.loverslab.com/files/file/25318-sexlab-p/)
-
-[SexLab Human Animation Remover](https://www.loverslab.com/files/file/18855-sl-default-animation-remover/)
 
 [SexLab Inflation Framework SE 1.2.2 beta Installer](https://www.loverslab.com/files/file/6938-sexlab-inflation-framework-se/)
 
@@ -86,13 +88,17 @@
 
 [SLAL_AnimationsByLeito_v1.6SE](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
-[SLAL_Billyy_Animations v8.9 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2024-9-1/)
+[SLAL_Billyy_Animations v8.9 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-4-1/)
+
+[SLAL_Billyy_Animations v9.1 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-4-1/)
 
 [SLAL_M2MAnimations_SE_v20210222](https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)
 
 [SlaveTats CumTextures Remake v1.2.5](https://www.loverslab.com/files/file/2968-sexlab-cum-textures-remake-slavetats/)
 
 [SLWidgets 2.0.15 (SE)](https://www.loverslab.com/files/file/19148-sl-widgets/)
+
+[SLWidgets 2.0.16 (SE)](https://www.loverslab.com/files/file/19148-sl-widgets/)
 
 [SOS - Futanari CBBE SSE V1.1b](https://www.loverslab.com/files/file/11344-sos-addon-futanari-cbbe-sse/)
 
@@ -104,4 +110,4 @@
 
 [TRX - Futanari Addon124](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
-[YameteKudasai - 2.1.3](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
+[YameteKudasai - 2.2.3](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
