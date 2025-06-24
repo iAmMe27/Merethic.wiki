@@ -1,5 +1,16 @@
 # Problematic Files
 
+## Merethic Specific Files
+### v1.3 Bodyslide Output
+https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=640612&game_id=1704
+
+### v1.3 Performance LOD Output
+https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=619873&game_id=1704
+
+### v1.3 Pretty LOD Output
+https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=619863&game_id=1704
+
+## Other Files
 ### Forest Nymph Outfits
 https://drive.google.com/file/d/1R3L8Or5HA6HQzEcEVoBFQSJnUV66FPKs/view?usp=sharing
 
@@ -13,16 +24,6 @@ https://mega.nz/file/NwpwDDTT#iQ4p3-BTUeLTCcRGU7uskIbG5udBsnpjZUT3xv02EQk
 https://mega.nz/folder/VsQV2RjY#0hVLXv1g3Y7LkTlt9D7YtQ
 
 ***Right click the file named `HG Hairdos 2 SE.rar` and click `Standard Download`, don't download the whole Mega folder as this won't work!***
-
-&nbsp;
-
-### Merethic Pretty DynDOLOD Output
-https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=564021&nmm=1&game_id=1704
-
-&nbsp;
-
-### Merethic Performance DynDOLOD Output
-https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=564025&nmm=1&game_id=1704
 
 &nbsp;
 
