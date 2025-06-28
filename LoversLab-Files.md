@@ -1,7 +1,5 @@
 [00 - Normal Version](https://www.loverslab.com/files/file/5051-halo-poser-se/)
 
-[1403708856_TRX-FutanariHorseAddon1_11](https://www.loverslab.com/files/file/22071-trx-futanari-horse-addon-beta-test/)
-
 [3BA Options](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/#)
 
 [Acheron Extension Library - 1.1.1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
@@ -107,7 +105,5 @@
 [SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20240412)](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
 
 [SOS NPC Female Pubics v 2.0.4](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/)
-
-[TRX - Futanari Addon124](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
 [YameteKudasai - 2.2.3](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
