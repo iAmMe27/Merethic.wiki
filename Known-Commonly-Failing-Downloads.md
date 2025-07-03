@@ -11,6 +11,11 @@ https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=619873&game_
 https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=619863&game_id=1704
 
 ## Other Files
+### TAWOBA Remastered 6.1 CBBE SE
+https://drive.google.com/uc?id=1c6Q4AivQcnXN_rio_hNXySf-4x6y5qA1&export=download
+
+https://www.mediafire.com/file/vglmfgdbaubm2ti/TAWOBA+REMASTERED+6.1+CBBE+SE.7z/file
+
 ### Forest Nymph Outfits
 https://drive.google.com/file/d/1R3L8Or5HA6HQzEcEVoBFQSJnUV66FPKs/view?usp=sharing
 
