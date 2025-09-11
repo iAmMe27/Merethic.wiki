@@ -1,5 +1,3 @@
-[AmorousAdventures 3.4 SE](https://mega.nz/#!bQoxnKZa!hb2QAHpKafYvw5NPY_eqDVi2AVAZ7-89NQkS6mR8Q6Y)
-
 [Anub SLAL 02.2025 SSE v2](https://mega.nz/folder/DVJgzDBY#Cifg6SQwKBH81xGsafhCOQ/file/PFg3gQoQ)
 
 [ED Horns SSE](https://mega.nz/file/o6o1wIhC#dX4vfLGvsYjzUmGxH7ECyyB0KuN3ELB0KFXybH8-Yyk)
