@@ -6,6 +6,8 @@
 
 [Adjusted pubic hair coloring](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/##)
 
+[AmorousAdventures-v3_4-SexLab.7z](https://www.loverslab.com/files/file/984-amorous-adventures-v34-20180602/)
+
 [Amorous Adventures Extended SE v1.2.4](https://www.loverslab.com/files/file/8849-amorous-adventures-extended-se/)
 
 [Amorous Adventures Text and Player Dialogue Revision](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
