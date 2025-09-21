@@ -6,8 +6,6 @@
 
 [Adjusted pubic hair coloring](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/##)
 
-[AmorousAdventures-v3_4-SexLab.7z](https://www.loverslab.com/files/file/984-amorous-adventures-v34-20180602/)
-
 [Amorous Adventures Extended SE v1.2.4](https://www.loverslab.com/files/file/8849-amorous-adventures-extended-se/)
 
 [Amorous Adventures Text and Player Dialogue Revision](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/)
@@ -37,6 +35,8 @@
 [DW 2022-03-03](https://www.loverslab.com/files/file/5123-dripping-when-aroused-se/)
 
 [Fill Her Up Baka Edition](https://www.loverslab.com/files/file/14920-fill-her-up-baka-edition/)
+
+[Flawns Vanilla Argonians Textures for TRX Futa Addon](https://www.loverslab.com/files/file/23135-flawns-vanilla-argonians-textures-for-trx-futa-addon/)
 
 [Flawns Vanilla Argonians Textures for TRX Futanari Horse Addon](https://www.loverslab.com/files/file/23144-flawns-vanilla-argonians-textures-for-trx-futanari-horse-addon/)
 
@@ -107,5 +107,7 @@
 [SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20240412)](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
 
 [SOS NPC Female Pubics v 2.0.4](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/)
+
+[SOS Pubic Hair for Futa (BodySlide)-63882-20220225-1645894729](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
 [YameteKudasai - 2.2.3](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
