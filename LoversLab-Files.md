@@ -92,8 +92,6 @@
 
 [SOS NPC Female Pubics v 2.0.4](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/)
 
-[SOS Pubic Hair for Futa (BodySlide)-63882-20220225-1645894729](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
-
 [Spank That Ass v4.8 BETA SE (27-Apr-2021)](https://www.loverslab.com/blogs/entry/20176-spank-that-ass/)
 
 [YameteKudasai - 2.2.3](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
