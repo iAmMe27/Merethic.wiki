@@ -2,6 +2,8 @@
 
 [3BA Options](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/#)
 
+[7.2025 SSE SLAL+SLSB LL ver](https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn-sse-072025-slal-slsb/)
+
 [Acheron Extension Library - 1.1.1.1](https://www.loverslab.com/files/file/27063-acheron-extension-library/)
 
 [Adjusted pubic hair coloring](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/##)
@@ -78,7 +80,7 @@
 
 [SLAL_AnimationsByLeito_v1.6SE](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
-[SLAL_Billyy_Animations v9.7 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-12-1/)
+[SLAL_Billyy_Animations v9.8 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-12-1/)
 
 [SLAL_M2MAnimations_SE_v20210222](https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)
 
@@ -92,7 +94,8 @@
 
 [SOS NPC Female Pubics v 2.0.4](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/)
 
+[SOS Pubic Hair for Futa (BodySlide)-63882-20220225-1645894729](n="is the BodySlide for the 4  pubic hair's on the Futa addon. \n<br /><br />For the Schlongs, you still need the BodySlide and TRX-Futanari Addon available on LoversLab:\n<br />https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/")
+
 [Spank That Ass v4.8 BETA SE (27-Apr-2021)](https://www.loverslab.com/blogs/entry/20176-spank-that-ass/)
 
 [YameteKudasai - 2.2.3](https://www.loverslab.com/files/file/23123-yamete-kudasai/)
-
