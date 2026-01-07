@@ -94,7 +94,7 @@
 
 [SOS NPC Female Pubics v 2.0.4](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/)
 
-[SOS Pubic Hair for Futa (BodySlide)-63882-20220225-1645894729](n="is the BodySlide for the 4  pubic hair's on the Futa addon. \n<br /><br />For the Schlongs, you still need the BodySlide and TRX-Futanari Addon available on LoversLab:\n<br />https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/")
+[SOS Pubic Hair for Futa (BodySlide)-63882-20220225-1645894729](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/)
 
 [Spank That Ass v4.8 BETA SE (27-Apr-2021)](https://www.loverslab.com/blogs/entry/20176-spank-that-ass/)
 
