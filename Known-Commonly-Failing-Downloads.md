@@ -1,14 +1,14 @@
 # Problematic Files
 
 ## Merethic Specific Files
-### v1.3 Bodyslide Output
+### Bodyslide Output
 https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=640612&game_id=1704
 
-### v1.3 Performance LOD Output
-https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=619873&game_id=1704
+### v1.4 Performance LOD Output
+https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=686780&game_id=1704
 
-### v1.3 Pretty LOD Output
-https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=619863&game_id=1704
+### v1.4 Pretty LOD Output
+https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=686778&game_id=1704
 
 ## Other Files
 ### TAWOBA Remastered 6.1 CBBE SE
