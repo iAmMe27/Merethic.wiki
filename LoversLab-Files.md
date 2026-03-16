@@ -20,7 +20,7 @@
 
 [CBPC Anus Support 2.2 FOMOD fixed](https://www.loverslab.com/files/file/22048-cbpc-separate-anal-collision-22-cbpc-156/)
 
-[CreatureFrameworkV3-1](https://www.loverslab.com/files/file/5464-more-nasty-critters-special-edition/)
+[CreatureFrameworkV3-2A](https://www.loverslab.com/files/file/5464-more-nasty-critters-special-edition/)
 
 [Damsels in Distress - SE (0) - Follower Collection ESL v2.3](https://www.loverslab.com/files/file/19789-damsels-in-distress-se-0-follower-collection/)
 
@@ -44,7 +44,7 @@
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
-[MoreNastyCrittersSE&AE_v16.1](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/)
+[MoreNastyCrittersSE&AE_v16_1A](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/#)
 
 [NCK30 SLAL 4.4 SE](https://www.loverslab.com/topic/249369-nck30-animations-37-se/#findComment-7042170)
 
@@ -80,11 +80,13 @@
 
 [SLAL_AnimationsByLeito_v1.6SE](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
-[SLAL_Billyy_Animations v9.8 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-12-1/)
+[SLAL_Billyy_Animations v10.0 SE](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-12-1/)
 
 [SLAL_M2MAnimations_SE_v20210222](https://www.loverslab.com/files/file/16160-m2m-animations-for-slal/)
 
 [SlaveTats CumTextures Remake v1.2.5](https://www.loverslab.com/files/file/2968-sexlab-cum-textures-remake-slavetats/)
+
+[SLSB_Billyy_Animations v10.0  for P+ users (Overwrite patch Still need SLAL version)](https://www.loverslab.com/files/file/3999-billyys-slal-animations-2025-12-1/#)
 
 [SOS - Futanari CBBE SSE V1.1b](https://www.loverslab.com/files/file/11344-sos-addon-futanari-cbbe-sse/)
 
@@ -93,6 +95,8 @@
 [SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20240412)](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
 
 [SOS NPC Female Pubics v 2.0.4](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/)
+
+[SOS Pubic Hair for Futa (BodySlide)-63882-20220225-1645894729](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip)
 
 [Spank That Ass v4.8 BETA SE (27-Apr-2021)](https://www.loverslab.com/blogs/entry/20176-spank-that-ass/)
 
