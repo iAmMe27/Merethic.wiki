@@ -35,4 +35,4 @@ https://mega.nz/folder/VsQV2RjY#0hVLXv1g3Y7LkTlt9D7YtQ
 https://drive.usercontent.google.com/download?id=1tpY3bDs-LR6rptf8oPUfraKs1CkxJJB3&export=download&authuser=0
 
 ### EyesMod3_FullUncompressed2K
-https://disk.yandex.ru/d/ogrEiFwGFnNcLQ
+https://sharemods.com/urydbou075o7/EyesMod3_FullUncompressed2K.7z.html
