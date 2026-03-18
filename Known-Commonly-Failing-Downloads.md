@@ -1,5 +1,8 @@
 # Problematic Files
 
+These files are here as a backup if you have issues downloading them from the other sources.
+You don't need to download these again, if you didn't experience any issues with downloading the mods in the other categories of the wiki.
+
 ## Merethic Specific Files
 ### Bodyslide Output
 https://www.nexusmods.com/Core/Libs/Common/Widgets/DownloadPopUp?id=640612&game_id=1704
