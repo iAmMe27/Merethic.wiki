@@ -10,6 +10,6 @@ Welcome to the Merethic wiki!
 
 ### [Mega Files](https://github.com/iAmMe27/Merethic/wiki/Mega-Files)
 
-### [Yandex Files](https://github.com/iAmMe27/Merethic/wiki/Yandex)
+### [Other Files](https://github.com/iAmMe27/Merethic/wiki/Yandex)
 
 ### [Known Commonly Failing Downloads](https://github.com/iAmMe27/Merethic/wiki/Known-Commonly-Failing-Downloads)
