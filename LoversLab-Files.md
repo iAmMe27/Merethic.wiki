@@ -54,6 +54,8 @@
 
 [OPTIONAL - AA Elisif Start Dialogue Only in Blue Palace](https://www.loverslab.com/files/file/23233-amorous-adventures-text-and-player-dialogue-revision/#)
 
+[PPA Custom Sound V2](https://www.loverslab.com/files/file/47040-ppa-sound-replacer/)
+
 [Practical Defeat Reanimated 0.4.9](https://www.loverslab.com/files/file/37721-practical-defeat-reanimated/)
 
 [Practical Defeat Reanimated Voicepack](https://www.loverslab.com/files/file/27944-practical-defeat-reanimated-047-voicepack/)
@@ -95,6 +97,8 @@
 [SOS - Schlongs of Skyrim with PapyrusUtil & SexLab Tweaks (20240412)](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
 
 [SOS NPC Female Pubics v 2.0.4](https://www.loverslab.com/files/file/10318-sos-female-pubic-hairs-colored-for-npcs/)
+
+[SOS Pubic Hair for Futa (BodySlide)-63882-20220225-1645894729](https://www.loverslab.com/files/file/19039-trx-futanari-addon-wip/")
 
 [Spank That Ass v4.8 BETA SE (27-Apr-2021)](https://www.loverslab.com/blogs/entry/20176-spank-that-ass/)
 
