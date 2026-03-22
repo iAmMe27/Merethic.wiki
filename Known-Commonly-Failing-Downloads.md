@@ -31,8 +31,5 @@ https://mega.nz/folder/VsQV2RjY#0hVLXv1g3Y7LkTlt9D7YtQ
 
 ***Right click the file named `HG Hairdos 2 SE.rar` and click `Standard Download`, don't download the whole Mega folder as this won't work!***
 
-### [Dint999] BDOR Hairs SSE 0.17
-https://drive.usercontent.google.com/download?id=1tpY3bDs-LR6rptf8oPUfraKs1CkxJJB3&export=download&authuser=0
-
 ### EyesMod3_FullUncompressed2K
 https://sharemods.com/urydbou075o7/EyesMod3_FullUncompressed2K.7z.html
