@@ -44,7 +44,7 @@
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
-[MoreNastyCrittersSE&AE_v16_1C](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/#)
+[MoreNastyCrittersSE&AE_v16_1E](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/#)
 
 [NCK30 SLAL 4.4 SE](https://www.loverslab.com/topic/249369-nck30-animations-37-se/#findComment-7042170)
 
