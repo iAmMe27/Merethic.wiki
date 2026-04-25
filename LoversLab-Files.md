@@ -20,7 +20,7 @@
 
 [CBPC Anus Support 2.2 FOMOD fixed](https://www.loverslab.com/files/file/22048-cbpc-separate-anal-collision-22-cbpc-156/)
 
-[CreatureFrameworkV3-2A](https://www.loverslab.com/files/file/5464-more-nasty-critters-special-edition/)
+[CreatureFrameworkV4_0](https://www.loverslab.com/files/file/5464-more-nasty-critters-special-edition/)
 
 [Damsels in Distress - SE (0) - Follower Collection ESL v2.3](https://www.loverslab.com/files/file/19789-damsels-in-distress-se-0-follower-collection/)
 
@@ -44,7 +44,7 @@
 
 [Maelstrom](https://www.loverslab.com/files/file/18500-maelstrom-norse-dungeon-quest-mod-se/)
 
-[MoreNastyCrittersSE&AE_v16_1E](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/#)
+[MoreNastyCrittersSE&AE_v16_1F](https://www.loverslab.com/files/file/5464-more-nasty-critters-specialanniversary-edition/#)
 
 [NCK30 SLAL 4.4 SE](https://www.loverslab.com/topic/249369-nck30-animations-37-se/#findComment-7042170)
 
