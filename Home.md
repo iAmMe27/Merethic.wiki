@@ -1,5 +1,8 @@
 Welcome to the Merethic wiki!
 
+> [!IMPORTANT]  
+> The URL text you see is the name of the file you need to download from the linked page.
+
 # Commonly Failing Downloads
 
 ### [Google Drive Files](https://github.com/iAmMe27/Merethic/wiki/Google-Drive-Files)
