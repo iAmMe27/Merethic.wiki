@@ -78,7 +78,7 @@
 
 [SexLab Vanilla Voices 2.8](https://www.loverslab.com/files/file/318-sexlab-vanilla-voices/)
 
-[SexLabFrameworkAE_v166b](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/)
+[SexLabFrameworkAE_v166c](https://www.loverslab.com/files/file/20058-sexlab-se-sex-animation-framework-v166b-01182024/)
 
 [SLAL_AnimationsByLeito_v1.6SE](https://www.loverslab.com/files/file/6357-slal-animation-pack-by-leito-se/)
 
